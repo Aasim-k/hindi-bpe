@@ -1,0 +1,37 @@
+Processing 4 chunks out of 82 total chunks (5% or max 20)
+Processing chunk 1/4
+
+Total text length: 5866286 characters
+Target vocabulary size: 5000
+Number of merges to perform: 4743
+
+Original vocab size (base bytes): 256
+Number of tokenized chunks: 1299688
+Original token count (before BPE): 14,564,092
+Limiting tokens from 1,299,688 to 100,000 for faster training
+Adjusted token count: 1,124,556
+Merging pairs: 100%|██████████| 4743/4743 [11:45<00:00,  6.72merge/s]
+
+============================================================
+COMPRESSION STATISTICS:
+============================================================
+Original token count (before BPE): 1,124,556
+Compressed token count (after BPE): 146,650
+Compression ratio: 7.67X
+Compression requirement met (>= 3.0): True
+============================================================
+
+
+============================================================
+VOCABULARY STATISTICS:
+============================================================
+Original vocab size (base bytes): 256
+Number of merges performed: 4743
+Special tokens count: 1
+Final vocabulary size (calculated): 5000
+Final vocabulary size (alternative calc): 5000
+Target vocabulary size: 5000
+Vocabulary size requirement met (5000+): True
+============================================================
+
+True
