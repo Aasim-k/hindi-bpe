@@ -75,7 +75,7 @@ tokenizer = HindiTokenizer()
 tokenizer.load_bpe_vocab("hindi_bpe_vocab.model")
 
 # Encode text
-text = "मेरा भारत महान।"
+text = "शुभ प्रभात।"
 token_ids = tokenizer.encode(text)
 print(f"Token IDs: {token_ids}")
 
@@ -103,7 +103,7 @@ tokenizer = HindiTokenizer()
 tokenizer.load_bpe_vocab("hindi_bpe_vocab.model")
 
 # Example 1: Simple Hindi text
-text1 = "मेरा भारत महान।"
+text1 = "शुभ प्रभात।"
 tokens1 = tokenizer.encode(text1)
 print(f"Text: {text1}")
 print(f"Tokens: {tokens1}")
@@ -111,7 +111,7 @@ print(f"Decoded: {tokenizer.decode(tokens1)}")
 # Output: Text == Decoded (True)
 
 # Example 2: Mixed language
-text2 = "मेरा भारत महान। Hello world! 12345"
+text2 = "शुभ प्रभात। Hello world! 12345"
 tokens2 = tokenizer.encode(text2)
 print(f"Tokens: {tokens2}")
 print(f"Decoded: {tokenizer.decode(tokens2)}")
@@ -120,19 +120,6 @@ print(f"Decoded: {tokenizer.decode(tokens2)}")
 text3 = "१२३४५ का गणितीय महत्व।"
 tokens3 = tokenizer.encode(text3)
 print(f"Tokens: {tokens3}")
-```
-
-### Tokenization Breakdown
-
-```python
-# Get initial tokenization chunks (before BPE)
-chunks = tokenizer.tokenize_hindi("मेरा भारत महान।")
-print(f"Chunks: {chunks}")
-# Output: ['मेरा', ' ', 'भारत', ' ', 'महान', '।']
-
-# Encode to final tokens (after BPE)
-tokens = tokenizer.encode("मेरा भारत महान।")
-print(f"Final tokens: {tokens}")
 ```
 
 ## 🎓 Training
@@ -332,3 +319,4 @@ The tokenizer meets all specified requirements:
 ## 📄 License
 
 This project is licensed under the MIT License.
+
